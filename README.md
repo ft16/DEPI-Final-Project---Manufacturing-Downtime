@@ -104,3 +104,4 @@ FILES & PROJECT ASSETS
 - manufacturing.downtime.pbix       : Main Power BI Desktop report file
 - https://docs.google.com/document/d/1xTVml_qlxzwECo0DeXak7lrt4-AWuliTEch-fmHGrHk/edit?tab=t.0 : Full project documentation & screenshots
 - README.txt                        : Quick-start project overview (this file)
+- https://1drv.ms/f/c/4B965A21085CE3F8/IgA6COsH3wsoSYpnLw3hUa1bAbIs7aNRPNByqB69WHgnaA4?e=5ij25L : Illustration video, presentation, and project content
