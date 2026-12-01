@@ -101,6 +101,6 @@ A FEW NOTES ON INTERPRETING THE NUMBERS
 --------------------------------------------------------------------------------
 FILES & PROJECT ASSETS
 --------------------------------------------------------------------------------
-- Manufacturing Downtime.pbix       : Main Power BI Desktop report file
+- manufacturing.downtime.pbix       : Main Power BI Desktop report file
 - https://docs.google.com/document/d/1xTVml_qlxzwECo0DeXak7lrt4-AWuliTEch-fmHGrHk/edit?tab=t.0 : Full project documentation & screenshots
 - README.txt                        : Quick-start project overview (this file)
