@@ -11,7 +11,7 @@ excel_file = "final_cleaned.xlsx"
 
 xl = pd.ExcelFile(excel_file)
 print("Available sheets:", xl.sheet_names)
-
+  
 
 def normalize_name(name):
   return " ".join(name.lower().replace("_", " ").split())
@@ -19,7 +19,7 @@ def normalize_name(name):
 
 sheet_map = {normalize_name(s): s for s in xl.sheet_names}
 
-
+  
 def load_sheet(target_name):
   key = normalize_name(target_name)
   if key in sheet_map:
@@ -39,6 +39,7 @@ downtime_per_batch = (
     .sum()
     .rename(columns={"Minutes": "Actual_Downtime_Minutes"})
 )
+
 
 df = (
     fact_line_productivity.merge(downtime_per_batch, on="Batch", how="left")
