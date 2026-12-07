@@ -2,6 +2,7 @@ from urllib.parse import quote_plus
 import pandas as pd
 from sqlalchemy import create_engine
 
+
 server = r"MOHAMED\SQLEXPRESS"
 database = "depi_db"
 excel_path = r"C:\Users\moham\OneDrive\Desktop\final_cleaned.xlsx"
@@ -13,6 +14,7 @@ odbc_str = (
     f"Trusted_Connection=yes;"
     f"TrustServerCertificate=yes;"
 )
+
 
 engine = create_engine(
     f"mssql+pyodbc:///?odbc_connect={quote_plus(odbc_str)}",
